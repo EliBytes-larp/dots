@@ -1,0 +1,34 @@
+inherits = "catppuccin_latte"
+
+"ui.background" = {}
+"ui.linenr" = "shadow"
+"ui.linenr.selected" = { fg = "ribbon", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "surface" }
+"ui.selection" = { bg = "navy", fg = "white" }
+"ui.statusline" = { fg = "white", bg = "navy" }
+"ui.statusline.normal" = { fg = "navy", bg = "ribbon", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "navy", bg = "kimono", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "white", bg = "obi", modifiers = ["bold"] }
+
+"keyword" = { fg = "ribbon", modifiers = ["bold"] }
+"function" = "hair_light"
+"string" = "cream"
+"variable" = "white"
+"variable.parameter" = "kimono"
+"type" = "ice"
+"constant" = "navy"
+"operator" = "hair_light"
+"comment" = { fg = "shadow", modifiers = ["italic"] }
+"error" = { fg = "white", bg = "obi", modifiers = ["bold"] }
+
+[palette]
+navy       = "#232b4d"
+shadow     = "#3a4880"
+surface    = "#5d72bd"
+obi        = "#b82e37"
+kimono     = "#f7b2c9"
+hair_light = "#e5d4ff"
+ribbon     = "#f9e79f"
+cream      = "#fff2bd"
+ice        = "#d9ebff"
+white      = "#f7f9ff"

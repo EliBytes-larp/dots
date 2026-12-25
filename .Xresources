@@ -1,0 +1,86 @@
+Xft.dpi: 96
+Xft.antialias: true
+Xft.hinting: true
+Xft.hintstyle: hintslight
+Xft.rgba: rgb
+Xft.lcdfilter: lcddefault
+
+XTerm*termName: xterm-256color
+XTerm*locale: true
+XTerm*utf8: 1
+XTerm*utf8Title: true
+XTerm*faceName: JetBrainsMono Nerd Font Mono
+XTerm*faceSize: 13
+XTerm*renderFont: true
+XTerm*boldMode: false
+XTerm*allowBoldFonts: true
+
+XTerm*selectToClipboard: true
+XTerm*keepSelection: true
+XTerm*trimSelection: true
+XTerm*cutNewline: false
+XTerm*cutToBeginningOfLine: false
+XTerm*highlightSelection: true
+XTerm*highlightColorMode: true
+
+XTerm*internalBorder: 1
+XTerm*borderWidth: 0
+XTerm*saveLines: 20000
+XTerm*scrollBar: false
+XTerm*jumpScroll: true
+XTerm*fastScroll: true
+XTerm*scrollTtyOutput: false
+XTerm*scrollTtyKeypress: true
+XTerm*scrollKey: true
+XTerm*cursorBlink: false
+XTerm*cursorUnderLine: true
+XTerm*pointerMode: 1
+XTerm*bellIsUrgent: true
+XTerm*visualBell: false
+
+XTerm*metaSendsEscape: true
+XTerm*altSendsEscape: true
+XTerm*eightBitInput: false
+XTerm*backarrowKey: false
+XTerm*deleteIsDEL: true
+XTerm*disallowedWindowOps: 20,21,SetXProp
+
+XTerm*charClass: 33:48,35:48,37:48,43:48,45-47:48,58:48,61:48,63-64:48,95:48,126:48
+XTerm*on3Clicks: regex ([[:alpha:]]+://)?([[:alnum:]!#+,./=?@_~-]|(%[[:xdigit:]][[:xdigit:]]))+
+
+XTerm*VT100.translations: #override \n\
+    Shift Ctrl <Key>C: copy-selection(CLIPBOARD) \n\
+    Shift Ctrl <Key>V: insert-selection(CLIPBOARD) \n\
+    Shift <Key>Insert: insert-selection(CLIPBOARD) \n\
+    Ctrl <Key>plus: larger-vt-font() \n\
+    Ctrl <Key>equal: larger-vt-font() \n\
+    Ctrl <Key>minus: smaller-vt-font() \n\
+    Ctrl <Key>0: set-vt-font(d) \n\
+    Ctrl <Btn4Down>: larger-vt-font() \n\
+    Ctrl <Btn5Down>: smaller-vt-font() \n\
+    Ctrl <Btn3Up>: exec-formatted("xdg-open '%t'", SELECTION)
+
+XTerm*background:              #16161e
+XTerm*foreground:              #f3e5db
+XTerm*cursorColor:             #f5a97f
+XTerm*pointerColor:            #f8c8a0
+XTerm*pointerColorBackground:  #16161e
+XTerm*highlightColor:          #242532
+XTerm*highlightTextColor:      #f5a97f
+
+XTerm*color0:  #16161e
+XTerm*color1:  #e8836b
+XTerm*color2:  #c5b89a
+XTerm*color3:  #f5a97f
+XTerm*color4:  #7e829c
+XTerm*color5:  #b496a8
+XTerm*color6:  #d9a589
+XTerm*color7:  #d8ccc8
+XTerm*color8:  #58596b
+XTerm*color9:  #f29b85
+XTerm*color10: #dcd0b4
+XTerm*color11: #f8c8a0
+XTerm*color12: #9ba0ba
+XTerm*color13: #ccb0c0
+XTerm*color14: #ebbfa6
+XTerm*color15: #f3e5db

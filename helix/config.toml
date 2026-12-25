@@ -1,0 +1,156 @@
+theme = "catppuccin_mocha"
+
+[editor]
+line-number = "relative"
+cursorline = true
+cursorcolumn = false
+bufferline = "multiple"
+color-modes = true
+true-color = true
+undercurl = true
+popup-border = "all"
+indent-heuristic = "hybrid"
+default-yank-register = "+"
+editor-config = true
+atomic-save = true
+auto-format = true
+auto-pairs = true
+auto-completion = true
+path-completion = true
+auto-info = true
+completion-trigger-len = 1
+completion-replace = true
+idle-timeout = 250
+completion-timeout = 5
+preview-completion-insert = true
+scrolloff = 8
+scroll-lines = 3
+mouse = true
+middle-click-paste = false
+text-width = 100
+workspace-lsp-roots = []
+default-line-ending = "lf"
+insert-final-newline = true
+trim-trailing-whitespace = true
+trim-final-newlines = true
+continue-comments = true
+end-of-line-diagnostics = "hint"
+jump-label-alphabet = "asdfghjklqwertyuiopzxcvbnm"
+gutters = ["diagnostics", "spacer", "line-numbers", "spacer", "diff"]
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.indent-guides]
+render = true
+character = "╎"
+skip-levels = 1
+
+[editor.whitespace.render]
+space = "none"
+tab = "all"
+nbsp = "all"
+nnbsp = "all"
+newline = "none"
+
+[editor.whitespace.characters]
+space = "·"
+nbsp = "⍽"
+nnbsp = "␣"
+tab = "→"
+tabpad = "·"
+newline = "⏎"
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name", "read-only-indicator", "file-modification-indicator"]
+center = ["primary-selection-length", "register"]
+right = ["diagnostics", "workspace-diagnostics", "selections", "position", "position-percentage", "total-line-numbers", "file-encoding", "file-line-ending", "file-type"]
+separator = "│"
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.lsp]
+enable = true
+display-messages = true
+display-progress-messages = true
+auto-signature-help = true
+display-inlay-hints = true
+display-signature-help-docs = true
+snippets = true
+goto-reference-include-declaration = true
+display-color-swatches = true
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
+other-lines = "error"
+prefix-len = 1
+max-wrap = 20
+max-diagnostics = 10
+
+[editor.auto-save]
+focus-lost = true
+after-delay.enable = true
+after-delay.timeout = 3000
+
+[editor.smart-tab]
+enable = true
+supersede-menu = false
+
+[editor.file-picker]
+hidden = false
+follow-symlinks = true
+deduplicate-links = true
+parents = true
+ignore = true
+git-ignore = true
+git-global = true
+git-exclude = true
+max-depth = 10
+
+[editor.search]
+smart-case = true
+wrap-around = true
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 25
+max-indent-retain = 40
+wrap-indicator = "↪ "
+wrap-at-text-width = false
+
+[keys.normal]
+esc = ["collapse_selection", "keep_primary_selection"]
+"C-s" = ":w"
+"C-q" = ":bc"
+"C-r" = ":config-reload"
+H = ":bp"
+L = ":bn"
+X = ["extend_line_up", "extend_to_line_bounds"]
+y = "yank_main_selection_to_clipboard"
+p = "paste_clipboard_after"
+P = "paste_clipboard_before"
+"C-j" = ["extend_to_line_bounds", "delete_selection", "paste_after"]
+"C-k" = ["extend_to_line_bounds", "delete_selection", "move_line_up", "paste_before"]
+"C-l" = "no_op"
+
+[keys.normal.space]
+r = ":sh clang -Wall -Wextra % -o /tmp/a.out && /tmp/a.out"
+w = ":w"
+q = ":q"
+x = ":wq"
+l = ":toggle lsp.display-inlay-hints"
+i = ":toggle inline-diagnostics.cursor-line hint disable"
+
+[keys.select]
+esc = ["collapse_selection", "keep_primary_selection", "normal_mode"]
+y = "yank_main_selection_to_clipboard"
+p = "paste_clipboard_after"
+P = "paste_clipboard_before"
+X = ["extend_line_up", "extend_to_line_bounds"]
+
+[keys.insert]
+"C-s" = ["normal_mode", ":w"]
+j = { k = "normal_mode" }
